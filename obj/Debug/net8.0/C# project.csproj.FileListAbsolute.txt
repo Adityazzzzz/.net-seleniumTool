@@ -1,0 +1,21 @@
+A:\Web-Dev\Projects\C# project\bin\Debug\net8.0\C# project.exe
+A:\Web-Dev\Projects\C# project\bin\Debug\net8.0\C# project.deps.json
+A:\Web-Dev\Projects\C# project\bin\Debug\net8.0\C# project.runtimeconfig.json
+A:\Web-Dev\Projects\C# project\bin\Debug\net8.0\C# project.dll
+A:\Web-Dev\Projects\C# project\bin\Debug\net8.0\C# project.pdb
+A:\Web-Dev\Projects\C# project\bin\Debug\net8.0\SeleniumExtras.WaitHelpers.dll
+A:\Web-Dev\Projects\C# project\bin\Debug\net8.0\WebDriver.dll
+A:\Web-Dev\Projects\C# project\bin\Debug\net8.0\runtimes\linux\native\selenium-manager
+A:\Web-Dev\Projects\C# project\bin\Debug\net8.0\runtimes\osx\native\selenium-manager
+A:\Web-Dev\Projects\C# project\bin\Debug\net8.0\runtimes\win\native\selenium-manager.exe
+A:\Web-Dev\Projects\C# project\obj\Debug\net8.0\C# project.csproj.AssemblyReference.cache
+A:\Web-Dev\Projects\C# project\obj\Debug\net8.0\C# project.GeneratedMSBuildEditorConfig.editorconfig
+A:\Web-Dev\Projects\C# project\obj\Debug\net8.0\C# project.AssemblyInfoInputs.cache
+A:\Web-Dev\Projects\C# project\obj\Debug\net8.0\C# project.AssemblyInfo.cs
+A:\Web-Dev\Projects\C# project\obj\Debug\net8.0\C# project.csproj.CoreCompileInputs.cache
+A:\Web-Dev\Projects\C# project\obj\Debug\net8.0\C# project.csproj.Up2Date
+A:\Web-Dev\Projects\C# project\obj\Debug\net8.0\C# project.dll
+A:\Web-Dev\Projects\C# project\obj\Debug\net8.0\refint\C# project.dll
+A:\Web-Dev\Projects\C# project\obj\Debug\net8.0\C# project.pdb
+A:\Web-Dev\Projects\C# project\obj\Debug\net8.0\C# project.genruntimeconfig.cache
+A:\Web-Dev\Projects\C# project\obj\Debug\net8.0\ref\C# project.dll
